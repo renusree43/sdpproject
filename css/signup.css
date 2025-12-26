@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #ffe7d6, #fff5e1, #ffd7b5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.signup-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+
+.signup-card {
+    background: #fff7f0;
+    border-radius: 25px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+}
+
+
+.project-title {
+    font-size: 2rem;
+    color: #b36b3d;
+    margin-bottom: 10px;
+}
+
+.signup-card h2 {
+    color: #a65a3f;
+    margin-bottom: 15px;
+}
+
+.tagline {
+    font-size: 0.95rem;
+    color: #7a4c2f;
+    margin-bottom: 25px;
+}
+
+
+.signup-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #5b4636;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid #e0cfc1;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #d18b5e;
+    box-shadow: 0 0 5px rgba(209,167,124,0.5);
+    outline: none;
+}
+
+
+.terms-check {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: #5b4636;
+}
+
+.terms-check input[type="checkbox"] {
+    margin-right: 10px;
+    accent-color: #d18b5e;
+}
+
+.terms-check a {
+    color: #b36b3d;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.terms-check a:hover {
+    text-decoration: underline;
+}
+
+
+.signup-button {
+    width: 100%;
+    padding: 12px 0;
+    background: linear-gradient(135deg, #e1a77c, #d18b5e);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600
+}

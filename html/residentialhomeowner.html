@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard - Hyderabad Portfolio</title>
+    <link rel="stylesheet" href="../css/residentialhomeowner.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="dashboard-header">
+            <div>
+                <h1>Hyderabad Dashboard</h1>
+                <span style="color: #8c7a6b; font-size: 0.9rem;">Overview of your portfolio</span>
+            </div>
+            <button class="btn-add" onclick="addNewProperty()">
+                <i class="fas fa-plus"></i> Add Property
+            </button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-value">8</span>
+                <span class="stat-label">Properties</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value">₹ 4.5L</span>
+                <span class="stat-label">Total Revenue</span>
+            </div>
+            <div class="stat-card" style="border-color: #a52a2a;">
+                <span class="stat-value" style="color: #a52a2a;">2</span>
+                <span class="stat-label" style="color: #a52a2a;">Vacant</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value">5</span>
+                <span class="stat-label">Requests</span>
+            </div>
+        </div>
+
+        <div class="property-grid">
+            
+            <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://imagecdn.99acres.com/media1/28619/18/572398833M-1755709194152.webp" alt="Luxury Interior">
+                    <span class="status-badge status-occupied">Occupied</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 85,000</span>
+                        <h3 class="property-title">Luxury 3BHK - Jubilee Hills, Road No. 10</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Tenant</span><span class="data-val">Mr. Reddy</span></li>
+                        <li><span class="data-label">Next Pay</span><span class="data-val">01 July</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-fill" onclick="messageTenant('Mr. Reddy')">Message</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://img.staticmb.com/mbphoto/property/cropped_images/2025/Sep/24/Photo_h470_w1080/81522323_2_hatsAppImage20250714at4.32.35PM_470_1080.jpeg" alt="Villa Exterior">
+                    <span class="status-badge status-vacant">Vacant</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 65,000</span>
+                        <h3 class="property-title">Green Villa - Gachibowli, Near ORR</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Views</span><span class="data-val">145</span></li>
+                        <li><span class="data-label">Posted</span><span class="data-val">3 days ago</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-tan" onclick="markRented()">Mark Rented</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://picsum.photos/id/1076/800/600" alt="Office Space">
+                    <span class="status-badge status-maintenance">Maintenance</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 1,20,000</span>
+                        <h3 class="property-title">Office Space - Cyber Towers Area, Hitech City</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Contractor</span><span class="data-val">Metro Services</span></li>
+                        <li><span class="data-label">Est. End</span><span class="data-val">15 Aug</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-fill" onclick="completeMaintenance()">Finish</button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://img.staticmb.com/mbimages/project/Photo_h470_w1080/Photo_h310_w462/Project-Photo-5-Reliance-Green-Village-Hyderabad-5039968_618_1000_310_462_470_1080.jpg" alt="Apartment">
+                    <span class="status-badge status-occupied">Occupied</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 45,000</span>
+                        <h3 class="property-title">2BHK Apartment - Banjara Hills, Road No. 12</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Tenant</span><span class="data-val">Priya S.</span></li>
+                        <li><span class="data-label">Lease</span><span class="data-val">11 Months</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-fill" onclick="messageTenant('Priya')">Message</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzae3TrZmqri-vkYL_kgF9ii-GK1FYrIvo1g&s" alt="Family Home">
+                    <span class="status-badge status-occupied">Occupied</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 32,000</span>
+                        <h3 class="property-title">Family Home - Kondapur, Near Botanical Garden</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Tenant</span><span class="data-val">Verma Family</span></li>
+                        <li><span class="data-label">Next Pay</span><span class="data-val">10 July</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-fill" onclick="messageTenant('Mr. Verma')">Message</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://img.staticmb.com/mbimages/project/Photo_h470_w1080/2025/12/23/Project-Photo-21-Shreemukh-Silver-Crest-Hyderabad-5438091_410_1440_470_1080.jpg.webp" alt="Condo">
+                    <span class="status-badge status-vacant">Vacant</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 55,000</span>
+                        <h3 class="property-title">High Rise Condo - Madhapur, Ayyappa Society</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Views</span><span class="data-val">89</span></li>
+                        <li><span class="data-label">Posted</span><span class="data-val">1 week ago</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-tan" onclick="markRented()">Mark Rented</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://img.staticmb.com/mbimages/project/Photo_h470_w1080/2025/12/10/Project-Photo-28-One-Hyderabad-Block-D-Phase-2-Hyderabad-5434535_410_1440_470_1080.jpg.webp" alt="Old House">
+                    <span class="status-badge status-maintenance">Maintenance</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 40,000</span>
+                        <h3 class="property-title">Heritage Home - Begumpet, Near Airport</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Contractor</span><span class="data-val">City Painters</span></li>
+                        <li><span class="data-label">Est. End</span><span class="data-val">30 Sep</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-fill" onclick="completeMaintenance()">Finish</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listing-card">
+                <div class="image-container">
+                    <img src="https://i.ytimg.com/vi/rszr3_jex2E/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAWFwXwpBuwOzlhwQdOPft6jTwc3g" alt="Shared Flat">
+                    <span class="status-badge status-occupied">Occupied</span>
+                </div>
+                <div class="content-area">
+                    <div class="card-header">
+                        <span class="price-tag">₹ 22,000</span>
+                        <h3 class="property-title">Shared Flat - Manikonda, Lanco Hills Road</h3>
+                    </div>
+                    <ul class="data-list">
+                        <li><span class="data-label">Tenants</span><span class="data-val">IT Employees</span></li>
+                        <li><span class="data-label">Lease</span><span class="data-val">Shared</span></li>
+                    </ul>
+                    <div class="action-grid">
+                        <button class="btn btn-outline" onclick="openEditModal(this)">Edit</button>
+                        <button class="btn btn-fill" onclick="messageTenant('Group')">Message</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <h2>Edit Property</h2>
+            <div class="form-group">
+                <label for="editTitle">Property Title</label>
+                <input type="text" id="editTitle">
+            </div>
+            <div class="form-group">
+                <label for="editPrice">Rent Amount (₹)</label>
+                <input type="text" id="editPrice">
+            </div>
+            <div class="form-group">
+                <label for="editStatus">Status</label>
+                <select id="editStatus">
+                    <option value="occupied">Occupied</option>
+                    <option value="vacant">Vacant</option>
+                    <option value="maintenance">Maintenance</option>
+                </select>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-outline" onclick="closeModal()">Cancel</button>
+                <button class="btn btn-fill" onclick="saveChanges()">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/residentialhomeowner.js"></script>
+
+</body>
+</html>
